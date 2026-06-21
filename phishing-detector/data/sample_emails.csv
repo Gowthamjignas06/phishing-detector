@@ -1,0 +1,7 @@
+sender,subject,body,label
+support@paypal.com,Your recent transaction,Hi, your payment of $25.00 was processed successfully. View your account at https://paypal.com/activity.,0
+noreply@amazon.com,Your order has shipped,Your order #123-456 has shipped and will arrive by Friday. Track it at https://amazon.com/orders.,0
+newsletter@github.com,GitHub Digest - Weekly,Here are the trending repositories this week on https://github.com/trending,0
+noreply@secure-paypal-verify.com,URGENT: Verify Your Account Now,Your account has been suspended! Click http://bit.ly/2xDq9 immediately to verify your password or lose access.,1
+support@login-amazon-update.com,Action Required: Update Payment,We could not process your payment. Update your billing info at http://192.168.99.1/amazon/billing/update,1
+alerts@your-bank-secure.net,Security Alert - Immediate Action,Unusual sign-in activity detected. Verify your identity now: http://tinyurl.com/bankverify or your account will be locked.,1
